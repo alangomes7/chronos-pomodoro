@@ -7,12 +7,12 @@ type DefaultButtonProps = {
 
 export function DefaultButton({
   icon,
-  colour = "green",
+  color = "green",
   ...props
 }: DefaultButtonProps) {
   return (
     <>
-      <button className={`${styles.button} ${styles[colour]}`} {...props}>
+      <button className={`${styles.button} ${styles[color]}`} {...props}>
         {icon}
       </button>
     </>
