@@ -63,8 +63,13 @@ export function taskReducer(
         ),
       };
     }
+    case TaskActionTypes.CHANGE_SETTINGS: {
+      return {
+        ...state,
+        config: action.payload,
+      };
+    }
   }
-
   // Sempre deve retornar o estado
   return state;
 }
